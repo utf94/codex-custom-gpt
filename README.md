@@ -584,8 +584,40 @@ Final report returned
 
 # Credits
 
-Built successfully as:
+Built successfully by:
 
-# OpenAI Custom GPT Sandbox
+# OpenAI Chat GPT Pro
 
 A remote execution, orchestration, and multi-agent automation platform designed for advanced Custom GPT Actions.
+
+
+# Research & Responsibility Notice
+
+This solution was presented and built as part of ChatGPT Pro Research focused on exploring methods to increase large-scale software engineering and repository refactoring speed through distributed AI-assisted execution workflows.
+
+A significant portion of the runtime architecture, orchestration design, automation logic, planning workflows, execution patterns, and generated implementation code was produced with the assistance of ChatGPT during iterative research and development sessions.
+
+The platform provides a remote execution and orchestration runtime capable of coordinating multiple lightweight AI execution workers for development automation, repository analysis, validation, and workflow acceleration.
+
+This solution does not embed or bundle proprietary Codex systems directly. Any external model runtimes, CLI tools, or orchestration layers are independently configured by the operator of the environment.
+
+Generated source code, shell commands, orchestration logic, workflow structures, and implementation patches may be partially or substantially AI-generated through ChatGPT-assisted development workflows.
+
+All generated code, shell execution, filesystem operations, and automated actions are executed entirely at the discretion and responsibility of the operator deploying this platform.
+
+Neither the developer, contributors, ChatGPT, nor OpenAI shall be held responsible for:
+
+- irreversible filesystem modifications
+- repository corruption
+- accidental deletion of files
+- infrastructure downtime
+- unintended command execution
+- data loss
+- security misconfiguration
+- misuse of remote execution capabilities
+- consequences of AI-generated code execution
+
+This runtime intentionally allows advanced shell operations, including:
+
+```bash
+rm -rf 
